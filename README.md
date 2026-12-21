@@ -8,7 +8,8 @@ I build **reliable AI agents, retrieval systems, and applied machine learning pi
 
 ### 🔧 Open-source contributions
 
-**[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** (86k★) · 2 merged PRs
+**[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** (86k★) · 3 merged PRs
 
 - [#8993](https://github.com/bytedance/deer-flow/pull/8993) · Tool calls from cut-off DeepSeek-family streams are dropped, not executed
 - [#9030](https://github.com/bytedance/deer-flow/pull/9030) · Anthropic overloads raised mid-stream are retried instead of ending the turn
+- [#9557](https://github.com/bytedance/deer-flow/pull/9557) · Headless CLI output no longer crashes when a Windows pipe isn't UTF-8
