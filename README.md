@@ -1,10 +1,10 @@
 ## Hello, I'm Zhaobin 👋
 
-I build **AI applications and agents**. Recent projects include a RAG tutor, a multi-agent chat studio, a browser extension, and a terminal side panel for coding agents.
+I build **reliable AI applications and agents** end to end, from model calls, tools, and retrieval to the backend and user interface. My work spans LLM agents, RAG, generative AI, and full-stack product development.
 
 - 🎓 **Master of Computing in Artificial Intelligence** student at the **National University of Singapore**
 - 🛠️ I enjoy **vibe coding** ideas all the way into something people can install and use
-- 🎯 Seeking internships in **AI application and agent development**; also open to MLE, FDE, AI PM, AIGC, AI game dev and research roles
+- 🎯 Seeking **AI Application / Agent / MLE / FDE / AI PM / AIGC / AI Game Dev** and **research internships**
 
 ### 🔧 Open-source contributions
 
