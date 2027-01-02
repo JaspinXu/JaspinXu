@@ -4,7 +4,7 @@ I build **reliable AI agents, retrieval systems, and applied machine learning pi
 
 - 🎓 **Master of Computing in Artificial Intelligence** student at the **National University of Singapore**
 - 🛠️ I like turning research ideas into testable systems
-- 🎯 Seeking **AI / LLM / Agent / MLE / FDE / AI PM** and **research internships**
+- 🎯 Seeking **AI / LLM / Agent / MLE / FDE / AI PM / AIGC / AI Game Dev** and **research internships**
 
 ### 🔧 Open-source contributions
 
